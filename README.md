@@ -4,7 +4,7 @@
 
 ### Control Telegram from a messenger chat, powered by an AI agent
 
-<a href="README.md"><kbd> <br> 🇬🇧 English <br> </kbd></a> &nbsp; <a href="README.fa.md"><kbd> <br> 🇮🇷 فارسی <br> </kbd></a>
+<h3>🌐 Language / زبان — <a href="README.md">English</a> · <a href="README.fa.md">فارسی</a></h3>
 
 </div>
 
