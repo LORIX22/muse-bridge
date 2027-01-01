@@ -1,25 +1,63 @@
-# Bale Telegram Bridge
+<div align="center">
 
-پلی بین یک پیام‌رسان داخلی (مثل بله) و تلگرام، با کمک ایجنت Muse.
-از چت بله دستور می‌دهی و Muse با مرورگر خودش آن را در تلگرام انجام می‌دهد.
+# 🌉 muse-bridge
 
-## پیش‌نیازها
-- دسترسی به Muse
-- یک اکانت فرعی بله برای Muse و یک اکانت دیگر برای دستور دادن
-- یک اکانت فرعی تلگرام
+### Control Telegram from a messenger chat, powered by an AI agent
 
-## راه‌اندازی
-1. متن فایل `PROMPT.md` را برای Muse بفرست.
-2. هر جا خواست وارد شوی، خودت در مرورگرش وارد شو. رمز و کد را در چت نفرست.
-3. از اکانت دستوردهنده در بله یک پیام آزمایشی بفرست.
+[![English](https://img.shields.io/badge/Language-English-2563eb?style=for-the-badge)](README.md)
+[![فارسی](https://img.shields.io/badge/زبان-فارسی-16a34a?style=for-the-badge)](README.fa.md)
 
-## هشدارها
-- Muse به اکانت‌هایی که واردشان شوی دسترسی کامل دارد. از اکانت اصلی استفاده نکن.
-- پیام‌رسان‌های داخلی را قابل مشاهده در نظر بگیر و اطلاعات حساس نفرست.
-- محدودیت‌ها فقط دستور متنی هستند و تضمین فنی نیستند.
-- دور زدن محدودیت‌های اینترنت ممکن است پیگرد قانونی داشته باشد.
-- قوانین Muse، بله و تلگرام را بررسی کن؛ ممکن است اکانت مسدود شود.
-- متا ممکن است از داده‌های Muse برای آموزش مدل استفاده کند.
+</div>
 
 ---
-ساخته‌ی **LORIX**
+
+## ✨ How it works
+
+```
+📱 You (Bale)  →  🤖 Muse (cloud browser)  →  ✈️ Telegram
+📱 Reply       ←  🤖 Muse                  ←  ✈️ Result
+```
+
+## 📋 Requirements
+
+| Item | Note |
+|---|---|
+| 🧑 Age | 18+ |
+| 🌍 VPN | US (preferred) or EU |
+| 🔑 Meta account | Email or phone number |
+| 💬 Two Bale accounts | One for Muse, one for you |
+| ✈️ Telegram | A secondary account |
+
+## 🆕 Step 1: Create your Muse account
+
+> ⚠️ Meta requires you to be located in a supported country. Using a VPN to get around this may get your Meta account restricted or disabled. Use an account you can afford to lose.
+
+1. Connect your VPN to a **US** server (or an EU country) and keep the same location.
+2. Open [muse.ai](https://muse.ai).
+3. Choose **Continue with Meta** and create an account with email or phone.
+4. Enter the confirmation code.
+5. Enter your real age and complete the age check.
+
+If you see "not available in your country", check that the VPN is connected, then try another US server.
+
+## 🔗 Step 2: Build the bridge
+
+1. Send the text in [PROMPT.md](PROMPT.md) to Muse.
+2. Sign in to Bale and Telegram **yourself** inside Muse's browser.
+3. Send a test message from your Bale account.
+
+## 🔒 Safety
+
+- Muse gets **full access** to signed-in accounts. Never use your main ones.
+- Assume domestic messengers can be monitored.
+- Chat limits are instructions, not technical locks.
+- Meta may use Muse data for AI training.
+- Bypassing internet restrictions may carry legal risk.
+
+---
+
+<div align="center">
+
+Made by **LORIX**
+
+</div>
