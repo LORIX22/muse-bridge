@@ -12,12 +12,10 @@
 
 <h2 dir="rtl">✨ چطور کار می‌کند؟</h2>
 
-<div align="center">
-<table dir="rtl">
-<tr><td align="center">📱 کاربر (بله)</td><td>⬅️</td><td align="center">🤖 ‏Muse</td><td>⬅️</td><td align="center">✈️ تلگرام</td></tr>
-<tr><td align="center">📱 پاسخ</td><td>➡️</td><td align="center">🤖 ‏Muse</td><td>➡️</td><td align="center">✈️ نتیجه</td></tr>
-</table>
-</div>
+```text
+📱 ‎کاربر (بله)‎  →  🤖 Muse  →  ✈️ ‎تلگرام‎
+📱 ‎پاسخ‎        ←  🤖 Muse  ←  ✈️ ‎نتیجه‎
+```
 
 <h2 dir="rtl">📋 پیش‌نیازها</h2>
 
