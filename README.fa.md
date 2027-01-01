@@ -4,8 +4,8 @@
 
 ### کنترل تلگرام از داخل چت پیام‌رسان، با کمک هوش مصنوعی
 
-[![English](https://img.shields.io/badge/Language-English-2563eb?style=for-the-badge)](README.md)
-[![فارسی](https://img.shields.io/badge/زبان-فارسی-16a34a?style=for-the-badge)](README.fa.md)
+[![English](https://img.shields.io/badge/Language-English-2563eb?style=flat)](README.md)
+[![فارسی](https://img.shields.io/badge/زبان-فارسی-16a34a?style=flat)](README.fa.md)
 
 </div>
 
@@ -50,6 +50,16 @@
 - محدود کردن به یک چت فقط دستور است، نه قفل فنی.
 - متا ممکن است از داده‌ها برای آموزش مدل استفاده کند.
 - دور زدن محدودیت اینترنت ممکن است پیگرد قانونی داشته باشد.
+
+</div>
+
+---
+
+<div align="center">
+
+## ⭐ از ما حمایت کنید
+
+اگر به کارتان آمد، **استار** ⭐ بدهید و **فورک** 🍴 کنید تا افراد بیشتری آن را ببینند.
 
 </div>
 
